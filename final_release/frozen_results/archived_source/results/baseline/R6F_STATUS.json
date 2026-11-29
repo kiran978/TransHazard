@@ -1,0 +1,18 @@
+{
+  "mode": "EXPLORATORY_NOT_VALIDATED",
+  "approved_labels": 0,
+  "point_test_pairs": 29,
+  "structure_registry_names": 45,
+  "structure_complete_pairs": 27,
+  "missing_pairs": [
+    "BIX-01",
+    "BIX-02"
+  ],
+  "endpoint_counts": {
+    "EC50_REPORTED": 21,
+    "LC50_REPORTED": 4,
+    "LC50_MORTALITY_YUAN_SI": 2
+  },
+  "rdkit": "2025.09.4",
+  "sklearn": "1.8.0"
+}

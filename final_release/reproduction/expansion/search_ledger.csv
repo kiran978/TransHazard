@@ -1,0 +1,9 @@
+source,link,decision,reason
+Guilhermino 1996,https://pubmed.ncbi.nlm.nih.gov/8867149/,PRIMARY_ABSTRACT_PILOT,Exact conventional acute EC50; full methods and QC pending
+Neuwoehner 2010,https://pubmed.ncbi.nlm.nih.gov/20044149/,SECONDARY_SENSITIVITY,Primary abstract confirms series but numeric values from regulatory table only
+Regulatory Table 123,https://downloads.regulations.gov/EPA-HQ-OPP-2012-0841-0020/attachment_2.pdf,SECONDARY_SENSITIVITY,Two unambiguous product names; screenshot fetch failed; methylurea naming discrepancy left out
+2011 organophosphate chapter,https://www.intechopen.com/chapters/13232,HOLD,Table units differ from narrative and combined mortality/immobility wording; do not use values
+Damasio 2007,https://pubmed.ncbi.nlm.nih.gov/17764719/,LEAD_ONLY,Same chemical pair already represented in EC50 register; LC50 clone assays require endpoint-specific extraction
+Maggio 2021,https://pubmed.ncbi.nlm.nih.gov/33706179/,EXISTING_NOT_NEW,Already in canonical 47 register; endpoint ambiguity preserved
+Bixafen dissertation,https://cnki.istiz.org.cn/kcms/detail/detail.aspx?dbcode=CDFD&dbname=CDFD2026&filename=1025098964.nh,EXISTING_NOT_NEW,Product molecular graphs remain unresolved
+Aldicarb review,https://www.apvma.gov.au/sites/default/files/publication/15461-aldicarb-environmental.pdf,LEAD_ONLY,Separate metabolite tests require parent assay comparability and endpoint review

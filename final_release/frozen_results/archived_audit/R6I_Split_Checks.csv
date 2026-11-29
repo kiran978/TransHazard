@@ -1,0 +1,13 @@
+run,scenario,grouping,n_pairs,n_groups,outer_split,neighbor_membership
+baseline,EC50_REPORTED_all_molar,study+connectivity,21,6,PASS,PASS
+baseline,EC50_REPORTED_all_molar,study+connectivity+scaffold,21,4,PASS,PASS
+baseline,EC50_mass_only,study+connectivity,18,6,PASS,PASS
+baseline,EC50_no_regulatory_or_nitroso,study+connectivity,16,4,PASS,PASS
+primary_abstract,EC50_REPORTED_all_molar,study+connectivity,22,7,PASS,PASS
+primary_abstract,EC50_REPORTED_all_molar,study+connectivity+scaffold,22,4,PASS,PASS
+primary_abstract,EC50_mass_only,study+connectivity,19,7,PASS,PASS
+primary_abstract,EC50_no_regulatory_or_nitroso,study+connectivity,17,5,PASS,PASS
+secondary_sensitivity,EC50_REPORTED_all_molar,study+connectivity,24,7,PASS,PASS
+secondary_sensitivity,EC50_REPORTED_all_molar,study+connectivity+scaffold,24,4,PASS,PASS
+secondary_sensitivity,EC50_mass_only,study+connectivity,21,7,PASS,PASS
+secondary_sensitivity,EC50_no_regulatory_or_nitroso,study+connectivity,19,5,PASS,PASS

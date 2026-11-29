@@ -1,0 +1,7 @@
+﻿Dataset,Grouping,Mean max similarity,Max similarity,Pairs ≥ 0.50,Coverage (%)
+Original (21),Study + connectivity,0.1663493115296681,0.325,0,0
+Original (21),Study + connectivity + scaffold,0.1172078278621025,0.1499183006535948,0,0
+Primary abstract (22),Study + connectivity,0.189124864825131,0.4156565656565656,0,0
+Primary abstract (22),Study + connectivity + scaffold,0.1172078278621025,0.1499183006535948,0,0
+Secondary sensitivity (24),Study + connectivity,0.1930922851891132,0.4156565656565656,0,0
+Secondary sensitivity (24),Study + connectivity + scaffold,0.1172078278621025,0.1499183006535948,0,0

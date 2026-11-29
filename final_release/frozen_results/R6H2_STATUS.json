@@ -1,0 +1,24 @@
+{
+  "stage": "R6H2",
+  "mode": "EXPLORATORY_NOT_VALIDATED",
+  "screened_numeric_or_bound_comparisons": 18,
+  "dispositions": {
+    "CENSORED_PRIMARY": 8,
+    "CROSS_STUDY_ONLY": 4,
+    "CENSORED_CROSS_STUDY": 3,
+    "CENSORED_STEREO": 2,
+    "STEREO_REPRESENTATION_HOLD": 1
+  },
+  "new_point_model_labels": 0,
+  "prior_cohort_sizes": [
+    21,
+    22,
+    24
+  ],
+  "new_model_fits": 0,
+  "structure_only_comparisons": 134,
+  "max_candidate_pair_similarity": 0.18524871355060035,
+  "candidate_comparisons_ge_0_5": 0,
+  "rdkit": "2025.09.4",
+  "decision": "STOP_FOCUSED_ROUND_NO_NEW_ELIGIBLE_MATCHED_POINT_PAIRS"
+}

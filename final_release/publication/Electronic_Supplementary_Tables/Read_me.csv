@@ -1,0 +1,31 @@
+﻿Worksheet,Source / purpose
+Run convention,Archived audited run; Windows alternative separate. No scientific release.
+T1_Datasets,Archived_original21_metrics.csv / R6I_Split_Checks.csv / R6I_Dataset_Flow.csv
+T2_Model_performance,Archived_original21_metrics.csv / R6I_Split_Checks.csv / R6I_Dataset_Flow.csv
+T3_Expansion,Archived_original21_metrics.csv / R6I_Split_Checks.csv / R6I_Dataset_Flow.csv
+T4_Reliability,Archived_original21_metrics.csv / R6I_Split_Checks.csv / R6I_Dataset_Flow.csv
+S8_Parameters,archived_source/results/baseline/run_model_test.py; R6J Figure 7 caption
+S1_Canonical_47,R6C_Canonical_47_Exploratory_Register.csv (frozen baseline)
+S1_Point_staging,baseline/R6F_Pair_Staging.csv
+S2_Structures,secondary_sensitivity/R6F_Structure_Registry.csv (superset of reference graphs)
+S2_Pair_descriptors,R6J Plot_Data/pair_descriptor_matrix.csv
+S2_PCA_coordinates,R6J Plot_Data/pair_PCA_coordinates.csv
+S2_PCA_loadings,R6J Plot_Data/PCA_loadings.csv
+S3_Eligibility,"baseline/R6C_Canonical_47_Exploratory_Register.csv; internal decision record, not an approval"
+S4_OOF_21,baseline/R6F_OOF_Predictions.csv
+S4_Splits_21,baseline/R6F_Split_Audit.csv
+S4_OOF_22,primary_abstract/R6F_OOF_Predictions.csv
+S4_Splits_22,primary_abstract/R6F_Split_Audit.csv
+S4_OOF_24,secondary_sensitivity/R6F_OOF_Predictions.csv
+S4_Splits_24,secondary_sensitivity/R6F_Split_Audit.csv
+S5_All_metrics,archived_audit/R6I_All_Metrics_Recomputed.csv
+S5_Fixed_cohort,archived_audit/R6I_Fixed_Cohort_Recomputed.csv
+S5_Split_checks,archived_audit/R6I_Split_Checks.csv
+S6_Coverage,archived_audit/R6I_Similarity_Coverage.csv
+S6_Aldicarb,R6H2_Neighbour_Summary.csv
+S7_Expansion_added,R6H1_new_evidence.csv
+S7_Focused_screen,R6H2_Evidence_Register.csv
+S7_Search_ledger,R6H2_Search_Ledger.csv
+Windows_alternative,"Windows_console_metrics.csv; console only, not verified against local OOF; not used in main tables"
+Dataset_flow,R6I_Dataset_Flow.csv
+Disposition_counts,R6I_Disposition_Counts.csv

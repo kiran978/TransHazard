@@ -1,0 +1,12 @@
+family,disposition,finding,source_url
+Aldicarb,REGULATORY_EXACT_CROSS_STUDY,"EPA 2015 p. 80; 2 candidate comparisons, distinct MRIDs.",https://downloads.regulations.gov/EPA-HQ-OPP-2020-0600-0041/attachment_8.pdf
+Chlorantraniliprole,REGULATORY_EXACT_AND_LIMITS,"2 exact and 3 limit comparisons, distinct tests.",https://www.apvma.gov.au/sites/default/files/publication/13651-prs-chlorantraniliprole.pdf
+Chlorantraniliprole,PRIMARY_NO_EXACT_PAIR,Primary abstract reports no toxicity for tested products at tested concentrations; not equal to zero potency.,https://pubmed.ncbi.nlm.nih.gov/25688749/
+Difenoconazole,PRIMARY_CENSORED,4 individual standards with EC50 >10 mg/L; parent described as range.,https://doi.org/10.1016/j.jhazmat.2021.126303
+Atrazine/difenoconazole,MIXTURE_ENDPOINT_MISMATCH,"Irradiated solution effects and mortality, not individual TP EC50.",https://pmc.ncbi.nlm.nih.gov/articles/PMC10051296/
+Sulfoxaflor photoproduct,NUMERICAL_AMBIGUITY,Primary abstract located; product point not verified; secondary review highlights unit issue.,https://pubmed.ncbi.nlm.nih.gov/34003530/
+Deltamethrin,PRIMARY_STEREO_AND_BOUNDS,Environmental stereoisomers and breakdown products; 7 entries in register. No stereochemical model changes.,https://publications.gc.ca/collections/collection_2019/eccc/en13-5/En13-5-89-161-eng.pdf
+Diuron,EXISTING_PILOT_ERRATUM_FLAG,Existing secondary sensitivity only; linked erratum not inspected; exact correction unknown.,https://pubmed.ncbi.nlm.nih.gov/20044149/
+Carbaryl/1-naphthol,CROSS_STUDY_LEAD,Regulatory compilation; no new matched same-assay exact pair recovered.,https://www.aphis.usda.gov/sites/default/files/rev-carbaryl-hhera-final.pdf
+Thiamethoxam/clothianidin,NO_EXACT_DMAGNA_EC50_PAIR,Screened primary acute comparison; D. magna immobilization median not calculable.,
+Bixafen,EXISTING_STRUCTURE_GAP,BIX-01 and BIX-02 remain without reference graphs. No additional structure confirmed.,

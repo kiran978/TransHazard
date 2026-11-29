@@ -1,0 +1,7 @@
+﻿run,candidate_id,reference_pairs_compared,nearest_reference,max_pair_similarity,count_ge_0_5
+baseline,ALD-1,21,IWF-03,0.18524871355060035,0
+baseline,ALD-2,21,IWF-03,0.18524871355060035,0
+primary_abstract,ALD-1,22,IWF-03,0.18524871355060035,0
+primary_abstract,ALD-2,22,IWF-03,0.18524871355060035,0
+secondary_sensitivity,ALD-1,24,IWF-03,0.18524871355060035,0
+secondary_sensitivity,ALD-2,24,IWF-03,0.18524871355060035,0

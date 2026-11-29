@@ -1,0 +1,6 @@
+chemical,smiles,source,origin
+Parathion,CCOP(=S)(OCC)Oc1ccc([N+](=O)[O-])cc1,https://pubchem.ncbi.nlm.nih.gov/compound/991,PUBCHEM_REFERENCE
+Paraoxon,CCOP(=O)(OCC)Oc1ccc([N+](=O)[O-])cc1,https://pubchem.ncbi.nlm.nih.gov/compound/9395,PUBCHEM_REFERENCE
+Diuron,CN(C)C(=O)Nc1ccc(Cl)c(Cl)c1,https://pubmed.ncbi.nlm.nih.gov/20044149/,NAME_DERIVED_GRAPH
+"3,4-Dichlorophenylurea",NC(=O)Nc1ccc(Cl)c(Cl)c1,https://pubmed.ncbi.nlm.nih.gov/20044149/,NAME_DERIVED_GRAPH
+"3,4-Dichloroaniline",Nc1ccc(Cl)c(Cl)c1,https://pubmed.ncbi.nlm.nih.gov/20044149/,NAME_DERIVED_GRAPH

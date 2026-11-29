@@ -1,0 +1,39 @@
+{
+  "mode": "EXPLORATORY_NOT_VALIDATED",
+  "approved_labels": 0,
+  "point_test_pairs": 29,
+  "structure_registry_names": 45,
+  "structure_complete_pairs": 27,
+  "missing_pairs": [
+    "BIX-01",
+    "BIX-02"
+  ],
+  "endpoint_counts": {
+    "EC50_REPORTED": 21,
+    "LC50_REPORTED": 4,
+    "LC50_MORTALITY_YUAN_SI": 2
+  },
+  "rdkit": "2025.09.4",
+  "sklearn": "1.8.0"
+}
+                        scenario                    target  n_pairs  n_groups                    grouping                      mode                 model                           status      MAE     RMSE  group_macro_MAE  mean_max_similarity  fraction_similarity_ge_0_5
+         EC50_REPORTED_all_molar          molar_delta_pX50       21         6          study+connectivity EXPLORATORY_NOT_VALIDATED          group_median             TESTED_NOT_VALIDATED 0.714235 0.988259         0.591421             0.166349                         0.0
+         EC50_REPORTED_all_molar          molar_delta_pX50       21         6          study+connectivity EXPLORATORY_NOT_VALIDATED        RF_descriptors             TESTED_NOT_VALIDATED 0.687228 1.003635         0.608849             0.166349                         0.0
+         EC50_REPORTED_all_molar          molar_delta_pX50       21         6          study+connectivity EXPLORATORY_NOT_VALIDATED           read_across             TESTED_NOT_VALIDATED 0.626396 0.806104         0.542830             0.166349                         0.0
+         EC50_REPORTED_all_molar          molar_delta_pX50       21         6          study+connectivity EXPLORATORY_NOT_VALIDATED qRASAR_ridge_crossfit             TESTED_NOT_VALIDATED 0.685007 0.967187         0.653423             0.166349                         0.0
+         EC50_REPORTED_all_molar          molar_delta_pX50       21         4 study+connectivity+scaffold EXPLORATORY_NOT_VALIDATED          group_median             TESTED_NOT_VALIDATED 0.713828 0.987694         0.616744             0.117208                         0.0
+         EC50_REPORTED_all_molar          molar_delta_pX50       21         4 study+connectivity+scaffold EXPLORATORY_NOT_VALIDATED        RF_descriptors             TESTED_NOT_VALIDATED 0.644164 0.917172         0.578733             0.117208                         0.0
+         EC50_REPORTED_all_molar          molar_delta_pX50       21         4 study+connectivity+scaffold EXPLORATORY_NOT_VALIDATED           read_across             TESTED_NOT_VALIDATED 0.739845 0.951728         0.756417             0.117208                         0.0
+         EC50_REPORTED_all_molar          molar_delta_pX50       21         4 study+connectivity+scaffold EXPLORATORY_NOT_VALIDATED qRASAR_ridge_crossfit             TESTED_NOT_VALIDATED 0.639101 0.898375         0.574632             0.117208                         0.0
+                  EC50_mass_only Reported_LogPotency_Point       18         6          study+connectivity EXPLORATORY_NOT_VALIDATED          group_median             TESTED_NOT_VALIDATED 0.906866 1.228596         0.739534             0.148990                         0.0
+                  EC50_mass_only Reported_LogPotency_Point       18         6          study+connectivity EXPLORATORY_NOT_VALIDATED        RF_descriptors             TESTED_NOT_VALIDATED 0.745564 1.073019         0.723159             0.148990                         0.0
+                  EC50_mass_only Reported_LogPotency_Point       18         6          study+connectivity EXPLORATORY_NOT_VALIDATED           read_across             TESTED_NOT_VALIDATED 0.770505 1.038693         0.621993             0.148990                         0.0
+                  EC50_mass_only Reported_LogPotency_Point       18         6          study+connectivity EXPLORATORY_NOT_VALIDATED qRASAR_ridge_crossfit             TESTED_NOT_VALIDATED 1.062039 1.447176         1.147489             0.148990                         0.0
+   EC50_no_regulatory_or_nitroso          molar_delta_pX50       16         4          study+connectivity EXPLORATORY_NOT_VALIDATED          group_median             TESTED_NOT_VALIDATED 0.632723 0.954567         0.466487             0.174228                         0.0
+   EC50_no_regulatory_or_nitroso          molar_delta_pX50       16         4          study+connectivity EXPLORATORY_NOT_VALIDATED        RF_descriptors             TESTED_NOT_VALIDATED 0.699063 1.000882         0.661445             0.174228                         0.0
+   EC50_no_regulatory_or_nitroso          molar_delta_pX50       16         4          study+connectivity EXPLORATORY_NOT_VALIDATED           read_across             TESTED_NOT_VALIDATED 0.626342 0.888578         0.492669             0.174228                         0.0
+   EC50_no_regulatory_or_nitroso          molar_delta_pX50       16         4          study+connectivity EXPLORATORY_NOT_VALIDATED qRASAR_ridge_crossfit             TESTED_NOT_VALIDATED 0.772055 1.078362         0.805243             0.174228                         0.0
+LC50_MORTALITY_YUAN_SI_all_molar          molar_delta_pX50        2         1          study+connectivity EXPLORATORY_NOT_VALIDATED                  NONE SKIP_INSUFFICIENT_GROUPS_OR_ROWS      NaN      NaN              NaN                  NaN                         NaN
+LC50_MORTALITY_YUAN_SI_all_molar          molar_delta_pX50        2         1 study+connectivity+scaffold EXPLORATORY_NOT_VALIDATED                  NONE SKIP_INSUFFICIENT_GROUPS_OR_ROWS      NaN      NaN              NaN                  NaN                         NaN
+         LC50_REPORTED_all_molar          molar_delta_pX50        4         2          study+connectivity EXPLORATORY_NOT_VALIDATED                  NONE SKIP_INSUFFICIENT_GROUPS_OR_ROWS      NaN      NaN              NaN                  NaN                         NaN
+         LC50_REPORTED_all_molar          molar_delta_pX50        4         2 study+connectivity+scaffold EXPLORATORY_NOT_VALIDATED                  NONE SKIP_INSUFFICIENT_GROUPS_OR_ROWS      NaN      NaN              NaN                  NaN                         NaN
