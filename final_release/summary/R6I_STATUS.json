@@ -1,0 +1,23 @@
+{
+  "stage": "R6I",
+  "mode": "EXPLORATORY_NOT_VALIDATED",
+  "checks": "PASS",
+  "windows_console_verified": false,
+  "approved_labels": 0,
+  "models_retrained": false,
+  "new_records": 0,
+  "run_counts": {
+    "baseline": {"prediction_rows":304,"split_rows":76,"metric_rows":16,"EC50_pairs":21},
+    "primary_abstract": {"prediction_rows":320,"split_rows":80,"metric_rows":16,"EC50_pairs":22},
+    "secondary_sensitivity": {"prediction_rows":352,"split_rows":88,"metric_rows":16,"EC50_pairs":24}
+  },
+  "source_versions": {
+    "baseline":{"rdkit":"2025.09.4","sklearn":"1.8.0"},
+    "primary_abstract":{"rdkit":"2025.09.4","sklearn":"1.8.0"},
+    "secondary_sensitivity":{"rdkit":"2025.09.4","sklearn":"1.8.0"}
+  },
+  "fixed_cohort_rows":64,
+  "original_cohort_metric_rows":24,
+  "all_similarity_ge_0_5_original_cohort":false,
+  "prospective_use":"NOT_ESTABLISHED"
+}
